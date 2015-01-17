@@ -5,6 +5,10 @@
 
 In the following two test cases, only the bus 5 and the connected load are modeled in PSCAD as the detailed system, while the remainder of the system are represented as the external system.
 
+The two test cases and data is provided as examples along with the tool, and they are available from https://github.com/OpenHybridSim/OHM-release/tree/master/Test%20cases
+
+The data is of PSS/E V30 format.
+
 2)Three-phase balanced application (only the positive sequence data is required) 
 
 The test case is corresponding to the PSCAD project file "IEEE9_bus5_positive.pscx" 
