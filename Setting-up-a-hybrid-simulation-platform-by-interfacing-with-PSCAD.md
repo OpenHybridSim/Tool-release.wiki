@@ -21,14 +21,11 @@ _NOTE:the start hybrid simulation time threshold must be at least one TS simulat
 
 ![FFT config](https://cloud.githubusercontent.com/assets/529196/5790354/d0f08506-9e51-11e4-9879-f0dc4c05323b.png)
 
-
 6. Hybrid simulation configuration in OpenHybridSim
-* Simulation type
-* Interaction protocol
-* Socket server port
-* Socket server time out
-* Configure the boundary
+-Simulation type
+-Interaction protocol
+-Socket server port
+-Socket server time out
+-Configure the boundary
 
 ![hybrid simulation setting](https://cloud.githubusercontent.com/assets/529196/5790258/4be3b8dc-9e4d-11e4-9f3f-8dc3163fee8b.png)
-
-***
