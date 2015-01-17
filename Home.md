@@ -14,7 +14,7 @@ Students and researchers have taken advantage of open-source software in several
 
 
 # Tutorials
-[Main-steps-to-run-Hybrid-simulation](https://github.com/OpenHybridSim/OHM-release/wiki/Main-steps-to-run-Hybrid-simulation)
+[1. Main-steps-to-run-Hybrid-simulation](https://github.com/OpenHybridSim/OHM-release/wiki/Main-steps-to-run-Hybrid-simulation)
 2. An overview of the GUI
 3. Setting up a hybrid simulation platform by interfacing with PSCAD 
 4. Examples
