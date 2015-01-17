@@ -11,7 +11,7 @@ The test case is corresponding to the PSCAD project file "IEEE9_bus5_positive.ps
 3)Single line to ground fault with three-phase/three-sequence network equivalents
 
 The test case is corresponding to the PSCAD project file "IEEE9_bus5_3P.pscx" 
-![ieee9-bus5-3P](https://cloud.githubusercontent.com/assets/529196/5790317/a930c956-9e4f-11e4-9fa5-1ce57edc1ad5.png)
+![ieee9-bus5-3P](https://cloud.githubusercontent.com/assets/529196/5790530/30d53842-9e5a-11e4-8607-49ce23acbf4a.png)
 
 
 2. IEEE 39 Bus with a HVDC link
