@@ -14,7 +14,7 @@ Students and researchers have taken advantage of open-source software in several
 
 
 # Tutorials
-[1. Main-steps-to-run-Hybrid-simulation](https://github.com/OpenHybridSim/OHM-release/wiki/Main-steps-to-run-Hybrid-simulation)
+[1. Main steps of running hybrid simulation](https://github.com/OpenHybridSim/OHM-release/wiki/Main-steps-to-run-Hybrid-simulation)
 
 [2. An overview of the GUI of OpenHybridSim](https://github.com/OpenHybridSim/OHM-release/wiki/An-overview-of-the-GUI-of-OpenHybridSim)
 
