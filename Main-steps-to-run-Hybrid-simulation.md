@@ -1,0 +1,1 @@
+The main steps to run hybrid simulation is depicted in the flow chart below:
