@@ -15,6 +15,7 @@ Students and researchers have taken advantage of open-source software in several
 
 # Tutorials
 1. Main steps to run hybrid simulation
+![flow chart](file:///E:/Dropbox/PhD%20project/OpenHybridSim/The%20main%20steps%20for%20running%20hybrid%20simulation.bmp)
 2. An overview of the GUI
 3. Setting up a hybrid simulation platform by interfacing with PSCAD 
 4. Examples
