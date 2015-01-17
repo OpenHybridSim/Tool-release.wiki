@@ -9,9 +9,8 @@
 ![socket component configuration](https://cloud.githubusercontent.com/assets/529196/5790398/600dd170-9e53-11e4-997e-db8fd72b1fb2.png)
 
 4. Setting up the "start hybrid simulation" switching signal and the Thevenin equivalent source signals
-![hybrid simulation signal](https://cloud.githubusercontent.com/assets/529196/5790322/d18f8f40-9e4f-11e4-9dfa-a845f896374f.png)
-
 _NOTE:the start hybrid simulation time threshold must be at least one TS simulation time step larger than the Time Delay value in the SOCKET COMPONENT setting to guarantee the updated Thevenin equivalent data is received before the voltage source signals are switched._
+![hybrid simulation signal](https://cloud.githubusercontent.com/assets/529196/5790322/d18f8f40-9e4f-11e4-9dfa-a845f896374f.png)
 
 5. FFT component for extracting the sequence based injection currents. Converting the magnitude to PU is required and phase output is in radian for this release.
 ![extracting seq current injections](https://cloud.githubusercontent.com/assets/529196/5790330/114751fe-9e50-11e4-874c-605cd6342415.png)
