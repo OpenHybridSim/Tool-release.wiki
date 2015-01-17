@@ -3,6 +3,8 @@
 1) One line diagram of the IEEE 9 Bus system
 ![ieee 9 bus system](https://cloud.githubusercontent.com/assets/529196/5790498/1f01910c-9e59-11e4-9eb3-c8e9f2bb9c98.jpg)
 
+In the following two test cases, only the bus 5 and the connected load are modeled in PSCAD as the detailed system, while the remainder of the system are represented as the external system.
+
 2)Three-phase balanced application (only the positive sequence data is required) 
 
 The test case is corresponding to the PSCAD project file "IEEE9_bus5_positive.pscx" 
