@@ -5,7 +5,7 @@
 
 In the following two test cases, only the bus 5 and the connected load are modeled in PSCAD as the detailed system, while the remainder of the system are represented as the external system.
 
-The two test cases and data is provided as examples along with the tool, and they are available from https://github.com/OpenHybridSim/OHM-release/tree/master/Test%20cases
+Two PSCAD project files for the test cases and the IEEE 9 bus sytem data are provided along with the tool release, and they are available from https://github.com/OpenHybridSim/OHM-release/tree/master/Test%20cases
 
 The data is of PSS/E V30 format.
 
