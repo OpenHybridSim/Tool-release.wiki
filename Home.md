@@ -3,7 +3,9 @@
 Welcome to the OHM-release wiki!
 
 ## Why hybrid simulation?
-The demand for EMT-TS hybrid simulation tool has been increasing along with the trend that more power electronic interfaced wind and PV systems are connected to power systems, coupled with a rapid development of HVDC and FACTS technology. 
+The last decade has seen a clear trend that more power electronic interfaced wind and PV systems are connected to power systems, coupled with a rapid development of HVDC and FACTS technology. More importantly, this trend is believed to be continue. For the perspective of power system simulation, this means a big challenge, as the existing positive-sequence transient stability simulation tools, e.g., PSS/E, PSLF, are inherently inadequate in terms of modeling for simulating the fast dynamics of power electronic devices, while the EMTP type simulators still suffer from modeling scale problem when simulating large scale power systems even with the latest hardware and software technology. The availability of all the required data for full EMT simulation adds to the problem.
+
+Fortunately, the combination of both, which is known as hybrid simulation, provides us an alternative to meet the challenge. In fact, the demand for EMT-TS hybrid simulation tool has been increasing along with the trend mentioned before.
 
 ## Why OpenHybridSim?
 Lots of research efforts have been devoted to methods and techniques for interfacing the EMT and TS simulators and development of hybrid simulators. However, like other researchers or engineers who would like to utilize hybrid simulation in their research or applications, the developers of this tool could not find any available tool for hybrid simulation when they started a project that required hybrid simulation two years ago, which also became one of the major driving forces for this open source project. 
