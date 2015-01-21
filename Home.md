@@ -25,4 +25,5 @@ Students and researchers have taken advantage of open-source software in several
 [4. Examples] (https://github.com/OpenHybridSim/OHM-release/wiki/Examples)
 
 [5. Introduction in a PSERC Webinar: Video] (https://mediasite.engr.wisc.edu/Mediasite/Play/8fd3cc360e76425b98ac1b34931b64dd1d?catalog=cb72ddcb-449c-47b6-a128-7dc900cefb04)
-[Slide of the webinar] http://www.pserc.wisc.edu/documents/general_information/presentations/pserc_seminars/psercwebinars2015/Vittal_PSERC_Webinar_Jan_2015_Slides.pdf
+
+[Slide of the webinar] (http://www.pserc.wisc.edu/documents/general_information/presentations/pserc_seminars/psercwebinars2015/Vittal_PSERC_Webinar_Jan_2015_Slides.pdf)
