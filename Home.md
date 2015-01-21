@@ -23,3 +23,5 @@ Students and researchers have taken advantage of open-source software in several
 [3. Setting up a hybrid simulation platform by interfacing with PSCAD] (https://github.com/OpenHybridSim/OHM-release/wiki/Setting-up-a-hybrid-simulation-platform-by-interfacing-with-PSCAD)
 
 [4. Examples] (https://github.com/OpenHybridSim/OHM-release/wiki/Examples)
+
+[5. Introduction in a PSERC Webinar] (https://mediasite.engr.wisc.edu/Mediasite/Play/8fd3cc360e76425b98ac1b34931b64dd1d?catalog=cb72ddcb-449c-47b6-a128-7dc900cefb04)
