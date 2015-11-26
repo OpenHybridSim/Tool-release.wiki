@@ -4,6 +4,12 @@
 2. Update the configuration of pscad_socket.pslx project by linking the downloaded static lib (pscad_socket.lib) to it. NOTE: the provided lib is only compatible with GFortran compiler
 ![link lib](https://cloud.githubusercontent.com/assets/529196/5790305/fc703508-9e4e-11e4-8808-00178c0201bc.png)
 
+Some users experienced the following error after the successfully performing the configurations above. 
+![image](https://cloud.githubusercontent.com/assets/529196/11431696/a3668b08-945a-11e5-886d-223d6eab65f1.png)
+
+It is very likely that you directly downloaded it by double-clicking on the pscad_socket.lib file and saving it by "view raw". A quick solution to this issue is to download the whole project as a zip file.
+
+
 3. Create an instance of the socket component in your hybrid simulation project. If the PSCAD and OpenHybridSim are running in the same PC, use the IP Address: 127.0.0.1 
 ![create instance of socket component](https://cloud.githubusercontent.com/assets/529196/5790313/82b3ecea-9e4f-11e4-89b1-3ee7606104fd.png)
 ![socket component configuration](https://cloud.githubusercontent.com/assets/529196/5790398/600dd170-9e53-11e4-997e-db8fd72b1fb2.png)
