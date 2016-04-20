@@ -1,6 +1,6 @@
 # Introduction
 
-Welcome to the OHM-release wiki!
+Welcome to the OpenHybridSim wiki!
 
 ## Why hybrid simulation?
 The last decade has seen a clear trend that more power electronic interfaced wind and PV systems are connected to power systems, coupled with a rapid development of HVDC and FACTS technology. More importantly, this trend is expected to continue, in a faster manner. From the perspective of power system simulation, this means a big challenge, as the existing positive-sequence transient stability simulation tools, e.g., PSS/E, PSLF,PSD-BPA, PSASP, are inherently inadequate in terms of modeling for simulating the fast dynamics of power electronic devices, while the EMTP type simulators still suffer from modeling scale problem when simulating large scale power systems even with the latest hardware and software technology. In addition, the availability of all the required data for full EMT simulation adds to the problem.
