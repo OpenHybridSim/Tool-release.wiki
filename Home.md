@@ -28,6 +28,6 @@ Students and researchers have taken advantage of open-source software in several
 [Slide/PPT] (http://www.pserc.wisc.edu/documents/general_information/presentations/pserc_seminars/psercwebinars2015/Vittal_PSERC_Webinar_Jan_2015_Slides.pdf)
 
 ## Reference
-Q. Huang, and V. Vittal. "Application of Electromagnetic Transient-Transient Stability Hybrid Simulation to FIDVR Study." IEEE Trans. on Power System, 2015. DOI: 10.1109/TPWRS.2015.2479588. [Link] (http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=7279209&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D7279209)
+Q. Huang, and V. Vittal. "Application of Electromagnetic Transient-Transient Stability Hybrid Simulation to FIDVR Study." IEEE Trans. on Power System, 2015. DOI: 10.1109/TPWRS.2015.2479588.  [Link] (http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=7279209&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D7279209)
 
-Q. Huang, and V. Vittal. "OpenHybridSim: An open source tool for EMT and phasor domain hybrid simulation," IEEE PES General meeting, 2016. [Link]https://www.researchgate.net/publication/297322818_OpenHybridSim_An_open_source_tool_for_EMT_and_phasor_domain_hybrid_simulation
+Q. Huang, and V. Vittal. "OpenHybridSim: An open source tool for EMT and phasor domain hybrid simulation," IEEE PES General meeting, 2016.  [Link](https://www.researchgate.net/publication/297322818_OpenHybridSim_An_open_source_tool_for_EMT_and_phasor_domain_hybrid_simulation)
